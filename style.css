@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #cce7ff;
+  text-align: center;
+}
+#game-area {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  margin: 20px auto;
+  background: #8fd19e;
+  border: 2px solid #333;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+#humano {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 20px;
+  width: 120px;
+  z-index: 10;
+  display: none;
+  transition: bottom 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+#humano-img {
+  width: 180px;
+  height: auto;
+}
+#humano-normal-img {
+  position: absolute;
+  width: 180px;
+  height: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 20px;
+  width: 120px;
+  z-index: 10;
+  display: none;
+  transition: bottom 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+.zombi {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: url('img/zombi-quieto.png') no-repeat center center;
+  background-size: contain;
+  cursor: pointer;
+  transition: top 0.5s, left 0.5s;
+}
+#empezar-btn, #nivel2-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #8fd19e;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#puntaje {
+  font-size: 20px;
+  margin-top: 10px;
+}
